@@ -1,6 +1,25 @@
 {
   "projects": [
     {
+      "id": "e2d7f90e-e731-4e41-ab42-cc5dc5318cf5",
+      "name": "Proyecto TFG",
+      "description": "Diseño de nube privada local (Edge Computing) sobre hardware de bajo consumo con Proxmox VE, Debian 13 (OpenLDAP) y contenedores Docker. Integra almacenamiento Samba/Nextcloud, proxy inverso HTTPS, VPN WireGuard y monitorización IoT aislada para impresoras 3D (Bambu Lab P1S y Elegoo Mars 5 Ultra) con alertas automatizadas en Telegram.",
+      "category": "Sistemas, Redes, Virtualización",
+      "tags": [
+        "Proxmox",
+        "Docker",
+        "Debian",
+        "OpenLDAP",
+        "WireGuard",
+        "IoT",
+        "Nginx",
+        "SysAdmin."
+      ],
+      "date": "2026-12-01",
+      "file": "proyecto-tfg/teaser-final.pdf",
+      "size": 454101
+    },
+    {
       "id": "5c503b12-2ce2-4e4d-925b-bafe38af7143",
       "name": "Implementación de Acceso Remoto Seguro (SSH) en Entorno Híbrido",
       "description": "Configuración de infraestructura de administración remota segura (SSH) para servidores híbridos. Incluye despliegue de red privada virtual en Hyper-V, instalación de OpenSSH nativo en Windows Server, enrutamiento estático con Netplan en Linux y auditoría de permisos de seguridad de red.",
